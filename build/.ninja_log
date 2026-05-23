@@ -1,0 +1,12 @@
+# ninja log v7
+4	15	1779551283191738537	CMakeFiles/clean.additional	4f1486b7750b057f
+15	20	1779551283203717527	clean	7adf74806070bde8
+4	224	1779551283447742682	StartUpLauncher_autogen/timestamp	cd290edb9a64d620
+4	224	1779551283447742682	StartUpLauncher_autogen/mocs_compilation.cpp	cd290edb9a64d620
+4	224	1779551283447742682	/home/simon/Dokumente/VSCodium/StartUp/build/StartUpLauncher_autogen/timestamp	cd290edb9a64d620
+4	224	1779551283447742682	/home/simon/Dokumente/VSCodium/StartUp/build/StartUpLauncher_autogen/mocs_compilation.cpp	cd290edb9a64d620
+231	1684	1779551283468313923	CMakeFiles/StartUpLauncher.dir/StartUpLauncher_autogen/mocs_compilation.cpp.o	cd32f22dfa09960
+231	2095	1779551283468803539	CMakeFiles/StartUpLauncher.dir/code/Windows/MainWindow_raw.cpp.o	2089c54d68584f45
+231	2130	1779551283468638827	CMakeFiles/StartUpLauncher.dir/code/api.cpp.o	ce109c97147ee1ab
+231	2491	1779551283468497450	CMakeFiles/StartUpLauncher.dir/code/main.cpp.o	71482ccedfccf92a
+2491	3012	1779551285729053056	StartUpLauncher	accbae14215e245d

@@ -1,0 +1,5 @@
+/home/simon/Dokumente/VSCodium/StartUp/build/CMakeFiles/StartUpLauncher.dir
+/home/simon/Dokumente/VSCodium/StartUp/build/CMakeFiles/edit_cache.dir
+/home/simon/Dokumente/VSCodium/StartUp/build/CMakeFiles/rebuild_cache.dir
+/home/simon/Dokumente/VSCodium/StartUp/build/CMakeFiles/StartUpLauncher_autogen_timestamp_deps.dir
+/home/simon/Dokumente/VSCodium/StartUp/build/CMakeFiles/StartUpLauncher_autogen.dir

@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_StartUpLauncher_FILE /home/simon/Dokumente/VSCodium/StartUp/build/StartUpLauncher)
+set(__QT_DEPLOY_TARGET_StartUpLauncher_TYPE EXECUTABLE)
